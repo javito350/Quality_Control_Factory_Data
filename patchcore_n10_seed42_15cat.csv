@@ -1,0 +1,17 @@
+category,image_auroc
+bottle,1.000000
+cable,0.943028
+capsule,0.861189
+carpet,0.981541
+grid,0.862991
+hazelnut,0.980714
+leather,1.000000
+metal_nut,0.977028
+pill,0.920895
+screw,0.513220
+tile,0.999639
+toothbrush,0.902778
+transistor,0.982500
+wood,0.987719
+zipper,0.952206
+OVERALL_MEAN,0.924363
